@@ -3,6 +3,9 @@
   padding: 0;
   box-sizing: border-box;
 }
+.hvid {
+  color: var(--color-text-inverted);
+}
 body {
   font-family: var(--font-family-sans);
   color: var(--color-text);
