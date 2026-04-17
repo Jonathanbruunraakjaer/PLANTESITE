@@ -1,76 +1,168 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/starter.css" />
+    <link rel="stylesheet" href="css/custom.css" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/burger.css" />
+    <link rel="stylesheet" href="css/cards.css" />
+    <link rel="stylesheet" href="css/forms.css" />
+    <link rel="icon" type="image/png" href="img/fav.png" />
+    <title>Emergency Site</title>
+  </head>
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="css/custom.css">
-  <link rel="stylesheet" href="css/fonts.css">
-  <link rel="stylesheet" href="css/general.css">
-  <link rel="stylesheet" href="css/layout.css">
-  <link rel="stylesheet" href="css/burger.css">
-  <link rel="stylesheet" href="css/cards.css">
-  <link rel="stylesheet" href="css/form.css">
-  <link rel="icon" type="image/png" href="img/fav.png">
-  <title>Emergency Site</title>
-</head>
+  <body id="register">
+    <header>
+      <nav>
+        <div id="logotype-wrapper" class="logo">
+          <a href="index.html"> LOGO-TYPE </a>
+        </div>
+        <ul class="menu">
+          <li><a class="menuItem" href="instruction.html">Nærkontakt</a></li>
+          <li><a class="menuItem" href="register.html">Indberet</a></li>
+        </ul>
+        <button class="burger">
+          <span class="line"></span>
+          <span class="line"></span>
+          <span class="line"></span>
+        </button>
+      </nav>
+    </header>
 
-<body id="register">
-  <header>
-    <nav>
-      <div id="logotype-wrapper" class="logo">
-        <a href="index.html"> LOGO-TYPE </a>
-      </div>
-      <ul class="menu">
-        <li><a class="menuItem" href="instruction.html">Nærkontakt</a></li>
-        <li><a class="menuItem" href="register.html">Indberet</a></li>
-      </ul>
-      <button class="burger">
-        <span class="line"></span>
-        <span class="line"></span>
-        <span class="line"></span>
-      </button>
-    </nav>
-  </header>
+    <main>
+      <h1>INDBERET</h1>
+      <section id="form-section">
+        <article id="form-info">
+          <h2>Tager dine planter over?</h2>
+          <p>Inberedt hvor slemt det står til i det land du bor i, og blive kontaktet hvis det står slemt til i dit område!! <br />Tak for at hjælpe med data til kortet så man kan se hvor slemt det står til i sit land.</p>
+        </article>
+        <form aria-label="sign up form" id="webform">
+          <div class="form-group">
+            <label for="firstname"> Fornavn </label>
+            <input required aria-describedby="first_name-error" type="text" id="firstname" name="firstname" />
+            <p class="error-message" id="firstname-error">Please skriv dit fornavn</p>
+          </div>
+          <div class="form-group">
+            <label for="lastname"> Efternavn </label>
+            <input required aria-describedby="lastname-error" type="text" id="lastname" name="lastname" />
+            <p class="error-message" id="lastname-error">Please skriv dit efternavn</p>
+          </div>
+          <div class="form-group">
+            <label for="alder"> Alder </label>
+            <input required aria-describedby="alder-error" type="number" id="alder" name="alder" />
+            <p class="error-message" id="alder-error">Please skrivdin alder</p>
+          </div>
+          <div class="form-group">
+            <label for="land"> Land </label>
+            <input required aria-describedby="land-error" type="text" id="land" name="land" />
+            <p class="error-message" id="land-error">Please skriv det land du kommer fra</p>
+          </div>
+          <div class="form-group">
+            <label for="tel"> Telefon nummer </label>
+            <input required aria-describedby="tel-error" type="tel" id="tel" name="tel" />
+            <p class="error-message" id="tel-error">Please skriv dit nummer</p>
+          </div>
+          <fieldset>
+            <legend>Hvor meget har planterne taget over?</legend>
+            <div>
+              <label for="lidt">
+                <input aria-describedby="risiko-error" required type="radio" id="lidt" name="risiko" value="Lidt" />
+                Lidt
+              </label>
 
-  <main>
-    <h1>INDBERET</h1>
-    <section id="form-section">
-      <article id="form-info">
-        <h2>Overskrift</h2>
-        <p>Tekst</p>
-      </article>
-      <form id="webform"></form>
-    </section>
-    <section id="form-summary">
-      <h2>Summary</h2>
-      <article>
-        <p class="placeholder">Opsummering</p>
-      </article>
-    </section>
-  </main>
-  <footer>
-    <nav>
-      <ul>
-        <li><a href="#">link</a></li>
-        <li><a href="#">link</a></li>
-        <li><a href="#">link</a></li>
-        <li><a href="#">link</a></li>
-      </ul>
-      <ul>
-        <li><a href="#">link</a></li>
-        <li><a href="#">link</a></li>
-        <li><a href="#">link</a></li>
-        <li><a href="#">link</a></li>
-      </ul>
-      <ul>
-        <li><a href="#">link</a></li>
-        <li><a href="#">link</a></li>
-        <li><a href="#">link</a></li>
-        <li><a href="#">link</a></li>
-      </ul>
-    </nav>
-  </footer>
-</body>
+              <label for="middel">
+                <input type="radio" id="middel" name="risiko" value="Middel" />
+                Middel
+              </label>
 
+              <label for="meget">
+                <input type="radio" id="meget" name="risiko" value="Meget" />
+                Meget
+              </label>
+              <p class="error-message" id="risiko-error">Please skriv dit nummer</p>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Hvilke redskaber har du?</legend>
+            <div>
+              <label for="motorsav">
+                <input type="checkbox" id="motorsav" name="tool" value="motorsav" />
+                Motorsav
+              </label>
+
+              <label for="saks">
+                <input type="checkbox" id="saks" name="tool" value="Saks" />
+                Hækkeklipper
+              </label>
+
+              <label for="brand">
+                <input type="checkbox" id="brand" name="tool" value="Brænder" />
+                Brænder
+              </label>
+
+              <label for="gras">
+                <input type="checkbox" id="gras" name="tool" value="Plæneklipper" />
+                Plæneklipper
+              </label>
+
+              <label for="handsker">
+                <input type="checkbox" id="handsker" name="tool" value="Havehandsker" />
+                Havehandsker
+              </label>
+            </div>
+          </fieldset>
+          <div>
+            <label for="comment">Evt kommentar</label>
+            <textarea name="comment" id="comment" rows="4" cols="40"> </textarea>
+          </div>
+          <div class="form-group">
+            <button>Indsend</button>
+          </div>
+        </form>
+      </section>
+      <section id="form-summary">
+        <h2>Dine svar</h2>
+        <article>
+          <p class="placeholder">Opsummering</p>
+        </article>
+        <div>
+          <p>Fornavn: <span id="firstname_output"></span></p>
+          <p>Efternavn: <span id="lastname_output"></span></p>
+          <p>Alder: <span id="alder_output"></span></p>
+          <p>Telefon: <span id="tel_output"></span></p>
+          <p>Land: <span id="land_output"></span></p>
+          <p>Risiko: <span id="risiko_output"></span></p>
+          <p>Tools: <span id="tool_output"></span></p>
+          <p>Kommentar: <span id="comment_output"></span></p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <nav>
+        <ul>
+          <li><a href="#">link</a></li>
+          <li><a href="#">link</a></li>
+          <li><a href="#">link</a></li>
+          <li><a href="#">link</a></li>
+        </ul>
+        <ul>
+          <li><a href="#">link</a></li>
+          <li><a href="#">link</a></li>
+          <li><a href="#">link</a></li>
+          <li><a href="#">link</a></li>
+        </ul>
+        <ul>
+          <li><a href="#">link</a></li>
+          <li><a href="#">link</a></li>
+          <li><a href="#">link</a></li>
+          <li><a href="#">link</a></li>
+        </ul>
+      </nav>
+    </footer>
+    <script src="js/forms.js"></script>
+  </body>
 </html>
